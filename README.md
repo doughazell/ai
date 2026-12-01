@@ -16,6 +16,22 @@ This is my Repo to learn about Transformer Neural Networks which has become a [H
 
 This has been a major journey for me which started by learning about Keras Sequential networks for [MNIST](https://en.wikipedia.org/wiki/MNIST_database) image processing with ["mmist-training-errors"](https://github.com/doughazell/mnist-training-errors) repo.  Then moved onto using ["Local Interpretable Model-agnostic Explanations"](https://nbviewer.org/url/arteagac.github.io/blog/lime_image.ipynb) (LIME) with [lime.py](https://github.com/doughazell/ai/blob/main/lime.py) (diagram below of LIME process).
 
+## Patching Huggingface
+This repo hooks the Huggingface framework in order to obtain weights/logit values, therefore the "vanilla" Transformers pkg needs to be changed with:
+* huggingface/copied-files/transformers/modeling_bert.py
+* huggingface/copied-files/transformers/trainer.py
+
+They need to replace the files found at "Location" from:
+```
+$ pip show transformers
+```
+It works with Transformers:
+```
+Version: 4.40.1
+```
+
+The remaining files copied via 'copy-huggingface-files' contain just debug for understanding the optimization/run-time process.
+
 ## Scripts
 * get-training-output
 * get-model-output
