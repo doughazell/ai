@@ -1,6 +1,7 @@
 # Huggin API
 
 * [Introduction](#introduction)
+* [Patching Huggingface](#patching-huggingface)
 * [Scripts](#scripts)
   * [get-training-output](#get-training-output)
   * [get-model-output](#get-model-output)
@@ -18,8 +19,8 @@ This has been a major journey for me which started by learning about Keras Seque
 
 ## Patching Huggingface
 This repo hooks the Huggingface framework in order to obtain weights/logit values, therefore the "vanilla" Transformers pkg needs to be changed with:
-* huggingface/copied-files/transformers/modeling_bert.py
-* huggingface/copied-files/transformers/trainer.py
+* [modeling_bert.py](https://github.com/doughazell/ai/blob/main/huggingface/copied-files/transformers/modeling_bert.py)
+* [trainer.py](https://github.com/doughazell/ai/blob/main/huggingface/copied-files/transformers/trainer.py)
 
 They need to replace the files found at "Location" from:
 ```
