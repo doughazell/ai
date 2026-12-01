@@ -31,7 +31,7 @@ It works with Transformers:
 Version: 4.40.1
 ```
 
-The remaining files copied via 'copy-huggingface-files' contain just debug for understanding the optimization/run-time process.
+The remaining files copied via ['copy-huggingface-files'](https://github.com/doughazell/ai/blob/main/huggingface/copy-huggingface-files) contain just debug for understanding the optimization/run-time process.
 
 ## Scripts
 * get-training-output
